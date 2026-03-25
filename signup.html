@@ -1,0 +1,95 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign up</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 5px;
+        }
+        h1,div{
+            text-align: center;
+        }
+        .lable1{
+            border: 1px solid black;
+            box-shadow: 2px 2px gray;
+        }
+        table{
+            border-collapse: collapse;
+            box-shadow: 3px 9px 15px -21px rgba(0, 0, 0, 0.3) ;
+        }
+        th{
+            border: 1px solid black;
+            padding: 10px;
+            font-size: large;
+            background-color: white;
+        }
+        tr{
+            border: 1px solid black;
+            padding: 10px;
+            font-size: medium;
+            text-align: center;
+        }
+        tr:nth-child(odd) {
+            background-color: #dddddd;
+        }
+        td{
+            border: 1px solid black;
+            padding: 10px;
+        }
+        .show{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <h1>Sign Up Page</h1>
+    <div>
+    <form action="" target="" id="f1" autocomplete="on" onsubmit="{add_data()}" >
+        <!-- <label class="lable1" for="" >Please select your Surname :-</label><br><br>
+        <input type="radio" name="surname" id="surname"value="Mr.">
+        <label for="Mr." >Mr.</label>&nbsp;
+        <input type="radio" name="surname" id="surname" value="Mrs.">
+        <label for="Mr." >Mrs.</label><br><br> -->
+        <label class="lable1" for="fname" >first name</label><br>
+        <input type="text"id="fname"name="fname"  ><br>
+        <label class="lable1" for="lname" >last name</label><br>
+        <input type="text"id="lname"name="lname"  ><br>
+        <label class="lable1" for="age" >age</label><br>
+        <input type="text"id="age"name="age"  ><br>
+        <!-- <label class="lable1" for="password">Password</label><br>
+        <input type="password" name="password" id="password" required><br><br>
+        <label class="lable1" for="country">Select your Country</label><br>
+        <select name="country" id="country">
+            <option value="Afghanistan">Afghanistan</option>
+            <option value="Albania">Albania</option>
+            <option value="Algeria">Algeria</option>
+            <option value="Andorra">Andorra</option>
+            <option value="Armenia">Armenia</option>
+            <option value="Angol">Angol</option>
+            <option value="null"selected>select</option>
+        </select><br><br>
+        <label class="lable1" for="dob">Select your date of birth</label><br>
+        <input type="date" name="dob" id="dob" min="1991-01-02"><br><br> -->
+        <button type="submit" >Sign up</button>
+    </form>
+     <!-- <input type="text"id="fname"name="fname"  ><br> -->
+     <!-- <button id="submit" onclick="{add_data()}">submit</button> -->
+
+    </div>
+    <div id="show" class="show">
+        <table id="data_table">
+            <tr>
+                <th>First Name</th>
+                <th>Last Name</th>
+                <th>Age</th>
+            </tr>
+        </table>
+    </div>
+    <script src="test.js"></script>
+</body>
+</html>

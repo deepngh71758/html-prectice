@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary:#DBF40C;
+    --color-secondary:#1D1D1D;
+    --color-dark:#181818;
+
+}
+@layer components {
+  * {
+    transition: all 0.3s ease;
+    font-family: "Sora", sans-serif
+  }
+  .wrapper{
+    @apply max-w-306 mx-auto py-12 md:py-20 lg:py-32 xl:px-0 px-6 ;
+  }
+  h1 {
+    font-size: clamp(36px, 5vw, 80px);
+  }
+  h2 {
+    font-size: clamp(25px, 4vw, 48px);
+  }
+  h3 {
+    font-size:39ox;
+  }
+  h4 {
+    font-size:clamp(21px, 3vw, 31px);
+  }
+  h5 {
+    font-size:25px;
+  }
+  h6 {
+    font-size:clamp(16px, 1.2vw, 20px);
+  }
+  p {
+    font-family: "Inter", sans-serif;
+    font-size: clamp(14px, 1.1vw, 16px);
+    color: #B0B0B0;
+  }
+  a {
+    @apply hover:text-primary ;
+  }
+  .btn-primary {
+    @apply bg-primary text-[14.4px] text-black py-2 px-4 sm:py-3 sm:px-6 md:py-4 md:px-8 lg:py-5.5 lg:px-10.25 rounded-4xl hover:text-primary hover:bg-dark;
+  }
+
+  .btn-dark {
+    @apply bg-dark text-[14.4px] py-2 px-4 sm:py-3 sm:px-6 md:py-4 md:px-8 lg:py-6.5 lg:px-10 rounded-4xl hover:text-black hover:bg-primary;
+  }
+  footer ul li a {
+    font-family: "Inter", sans-serif;
+  }
+  .snall-font {
+    @apply max-w-full lg:max-w-72.5 text-[14.4px];
+  }
+
+
+}
+

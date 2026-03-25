@@ -1,0 +1,39 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>review page</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 5px;
+        }
+        h1,form{
+            text-align: center;
+        }
+        .lable1{
+            border: 1px solid black;
+            box-shadow: 2px 2px gray;
+        }
+        textarea{
+            width: 20%;
+            height: 20%;
+            box-shadow: 5px 5px gray;
+        }
+        button :hover{
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Write your Review</h1>
+    <form action="successful.html" target="_blank">
+        <label class="lable1" for="name" >Your name</label><br>
+        <input type="text"id="name"name="name" required placeholder="Name" ><br>
+        <label class="lable1" for="age" >Your age</label><br>
+        <input type="number" name="age" id="age" value="18" min="18" max="40"><br>
+        <textarea name="review" id="review" placeholder="write your review here" maxlength="100"></textarea><br><br>
+        <button type="submit">submit review</button>
+    </form>
+</body>
+</html>

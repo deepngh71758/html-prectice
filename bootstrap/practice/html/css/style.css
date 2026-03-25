@@ -1,0 +1,27 @@
+body {
+    font-family:"Poppins",sans-serif;
+}
+.navbar-dark .navbar-nav .nav-link {
+    color: white;
+    
+}
+.navbar-expand-lg .navbar-nav .nav-link {
+    padding-right: 2rem;
+    padding-left: 2rem;
+    
+}
+.btn-primary {
+    color: #000000;
+    border-radius: 3rem;
+    padding: 1rem 3rem;
+    background-color: #f9c06a;
+    border: 0;
+}
+.btn-primary:hover {
+    background-color: #f9a06a;
+    color: #000000;
+}
+.menu-right .nav-link {
+    text-decoration: underline;
+    padding: 1rem 3rem;
+}

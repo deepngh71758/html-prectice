@@ -1,0 +1,227 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First page</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/9029/9029931.png">
+    <style>
+        * {
+            box-sizing: border-box;
+            /* border: 1px solid black; */
+
+        }
+        h3{
+            font-size: 1.5vw;
+        }
+        marquee {
+            background-color: yellow;
+            color: red;
+            font-weight: bold;
+
+        }
+
+        header img,h1 {
+            width: 6vw;
+            height: 8vw;
+            float: left;
+        }
+
+        header {
+            font-size: 1.9vw;
+            /* font-size: x-large; */
+            font-family: cursive;
+            border: 1px solid black;
+            padding-left: 10px;
+            padding-right: 10px;
+            border-radius: 10px;
+        }
+
+        header ul {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            float: right;
+            list-style: none;
+        }
+
+        nav {
+            font-size: 1.9vw;
+            margin-bottom: 10px;
+            border: 1px solid black;
+            border-radius: 5px;
+            padding: 10px;
+            background-color: hsl(192, 50%, 34%);
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            overflow: hidden;
+        }
+
+        li {
+            background-color: hsl(0, 0%, 100%);
+            border-collapse: separate;
+            float: left;
+            margin-left: 13px;
+            border: 1px solid black;
+            opacity: 0.5;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        li :hover {
+            opacity: 1.0;
+            background-color: #fb9a08;
+        }
+
+        li a {
+            padding: 5px;
+            text-decoration: none;
+            color: black;
+        }
+
+        section {
+            width: 75vw;
+            height: 40%;
+            float: left;
+            border: 1px solid #4a4a4a;
+            box-shadow: 10px 10px 5px lightblue;
+            margin-right: 15px;
+            margin-bottom: 15px;
+        }
+
+        section iframe {
+            width: 100%;
+            height: 100%;
+        }
+
+        aside {
+            width: 17vw;
+            height: 40%;
+            float: right;
+            padding-left: 20px;
+            padding-right: 20px;
+            border: 1px solid black;
+        }
+        .scrollable-container {
+            height: 55%; 
+            overflow-y: auto; 
+            border: 1px solid #ccc;
+            padding: 10px;
+            }
+        article {
+            padding: 30px;
+            font-weight: bold;
+            text-align: justify;
+            float: inline-start;
+        }
+        footer {
+            align-items: center;
+            font-family: cursive;
+            font-size: 2vw;
+        }
+
+        footer img {
+            width: 6vw;
+            height: 8vw;
+            float: left;
+            margin: 10px;
+        }
+        /* footer p,h1{
+            width: 40%;
+            float: inline-start;
+        } */
+         @media(max-width:500px){
+            section, aside{
+                width: 100%;
+                /* height: auto; */
+                margin-bottom: 15px;
+            }
+            h1,h3{
+            font-size: 3vw;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <marquee behavior="" direction="">This is a test page</marquee>
+    <header>
+        <img src="https://cdn-icons-png.flaticon.com/512/9029/9029931.png" alt="logo">
+        <h2>Something
+            <ul>
+                <li><a href="home">Home</a></li>
+                <li><a href="contect">Contact</a></li>
+                <li><a href="about">About</a></li>
+            </ul>
+        </h2>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="login.html" target="iframe1">Log In</a></li>
+            <li><a href="signup.html" target="iframe1">Sign Up</a></li>
+            <li><a href="review.html" target="iframe1">Review</a></li>
+        </ul>
+    </nav>
+    <div>
+    <section>
+        <iframe src="iframepage.html" name="iframe1"></iframe>
+    </section>
+    <aside>
+        <div>
+        <h3>Some news content</h3>
+        <p class="scrollable-container">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsam
+                pariatur inventore ipsum corporis id repudiandae
+                delectus tempore quas cupiditate ea ullam in quos distinctio aspernatur porro, assumenda nisi modi
+                similique
+                veritatis sed minima doloribus eveniet? Commodi, modi omnis? Temporibus maxime voluptatum nostrum odio
+                vero.
+                Magnam repellat hic earum id repudiandae dolores suscipit? Officia ut, nobis non amet dignissimos quidem
+                quaerat
+                facere distinctio vitae perspiciatis iusto eum labore odio dolores voluptate ex fugiat sapiente velit
+                ipsa sunt
+                placeat soluta harum. Rem cupiditate obcaecati deserunt sint eos. Unde placeat ipsam distinctio
+                quibusdam, quod
+                magni, impedit dolore et, delectus corrupti beatae saepe velit expedita explicabo voluptas ullam sint!
+                Officiis
+                assumenda optio illo dolorem ea exercitationem molestias! Animi neque nisi consequatur dolorem molestiae
+                corporis eaque recusandae! Fuga mollitia nulla hic eligendi, nihil, animi saepe laboriosam rerum vero
+                quae
+                tempora eveniet sint alias ipsa laborum velit similique omnis. Fugit quasi rem laboriosam delectus nam
+                ullam,
+                illo, iusto ea quia sit id sint. Alias aliquam possimus earum maxime, voluptatem quaerat tenetur
+                consequuntur,
+                praesentium maiores aliquid accusantium debitis rem quam molestias, voluptate aut tempore ea iusto
+                obcaecati
+                distinctio at. Quidem rerum ut mollitia fugiat quas? Doloribus expedita assumenda ducimus maxime quos
+                quaerat
+                quasi debitis possimus recusandae laudantium!
+        </p>
+        </div>
+    </aside>
+    </div>
+    <article>
+        <h3>some information about page</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae magnam blanditiis labore repellendus dolorem
+            ad unde, porro totam, sapiente eaque fugiat, molestiae incidunt natus suscipit hic facilis consequatur?
+            Sunt, mollitia fuga! Necessitatibus, deserunt magni eveniet architecto consequatur natus fuga animi
+            voluptatibus. Soluta porro, dignissimos perferendis praesentium nesciunt facilis laboriosam assumenda
+            expedita mollitia nisi error, non totam corporis id. Eos ratione molestias nemo magnam earum quas natus
+            laborum repellendus cumque sint, unde esse a voluptates vitae reprehenderit fugit, doloribus mollitia id
+            dolorum accusamus vel aperiam facere temporibus. Nisi dolorum possimus, ipsa omnis nulla cupiditate sit vel
+            doloribus tempore in? Consectetur, saepe!</p>
+    </article>
+    <footer>
+        <img src="https://cdn-icons-png.flaticon.com/512/5309/5309729.png" alt="footer image">
+        <h1>Thankyou</h1>
+        <!-- <p><h4>Information about company or author</h4>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Placeat
+        fuga dolorum et optio minus molestias, ipsum esse ea quo, atque vel, dolor quia? Ex similique nam odit tempora
+        tempore nihil?</p> -->
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - Larry's Camera Hire</title>
+
+<style>
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: #1f4fa3;
+    color: white;
+    padding: 15px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+/* ===== SECTION COMMON ===== */
+section {
+    padding: 80px 0;
+}
+
+.section-light {
+    background: #f9f9f9;
+}
+
+.section-blue {
+    background: #2f6fd6;
+    color: white;
+}
+
+/* ===== GRID ===== */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+}
+
+.col {
+    flex: 1;
+    min-width: 280px;
+}
+
+/* ===== HEADINGS ===== */
+h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 16px;
+    color: #555;
+}
+
+.section-blue p {
+    color: #eee;
+}
+
+/* ===== IMAGES ===== */
+img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* ===== FEATURES ===== */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.feature-box {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.section-blue .feature-box {
+    color: #333;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #2f6fd6;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+/* ===== TESTIMONIALS ===== */
+.testimonials {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.testimonial-card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    color: #333;
+}
+
+.testimonial-card h4 {
+    margin-top: 15px;
+}
+
+/* ===== MAP ===== */
+.map {
+    width: 100%;
+    height: 400px;
+    margin-top: 30px;
+}
+
+iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #111;
+    color: white;
+    padding: 50px 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+footer a {
+    color: #aaa;
+    text-decoration: none;
+    display: block;
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+footer a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    h2 {
+        font-size: 28px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="container navbar">
+        <h1>Larry's</h1>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Equipment</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+</header>
+
+<!-- OUR STORY -->
+<section>
+    <div class="container row">
+        <div class="col">
+            <h2>Our Story</h2>
+            <p>
+                What started as a passion project has grown into a trusted hub for creatives.
+                We built our business around a house-pickup model offering flexible hours
+                and personalized gear walkthroughs.
+            </p>
+        </div>
+        <div class="col">
+            <img src="https://via.placeholder.com/600x400" alt="Studio Image">
+        </div>
+    </div>
+</section>
+
+<!-- WHAT SETS US APART -->
+<section class="section-light">
+    <div class="container">
+        <h2>What Sets Us Apart</h2>
+        <div class="features">
+            <div class="feature-box">
+                <h4>Exceptional Service</h4>
+                <p>Friendly, helpful support from booking to return.</p>
+            </div>
+            <div class="feature-box">
+                <h4>Flexible Pickup</h4>
+                <p>Pickup & drop-off designed around your schedule.</p>
+            </div>
+            <div class="feature-box">
+                <h4>Top-Notch Kit</h4>
+                <p>Regularly tested and well-maintained equipment.</p>
+            </div>
+            <div class="feature-box">
+                <h4>No Deposit Required</h4>
+                <p>Simple booking process with full transparency.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- OUR APPROACH -->
+<section>
+    <div class="container row">
+        <div class="col">
+            <h2>Our Approach</h2>
+            <p>
+                We make your creative process smoother, offering
+                expert advice and reliable equipment.
+            </p>
+            <a href="#" class="btn">Find Your Gear Now</a>
+        </div>
+        <div class="col">
+            <img src="https://via.placeholder.com/600x400" alt="Equipment Image">
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section-blue">
+    <div class="container">
+        <h2>Client Testimonials</h2>
+        <div class="testimonials">
+            <div class="testimonial-card">
+                <p>Great service and quality equipment. Highly recommend!</p>
+                <h4>Robert Fox</h4>
+            </div>
+            <div class="testimonial-card">
+                <p>Professional, flexible, and reliable every time.</p>
+                <h4>Dianne Russell</h4>
+            </div>
+            <div class="testimonial-card">
+                <p>Excellent support and fantastic gear selection.</p>
+                <h4>Eleanor Pena</h4>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- VISIT US -->
+<section class="section-light">
+    <div class="container">
+        <h2>Visit Us</h2>
+        <p>1 Clifton Street, Prospect SA 5082</p>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019275329612!2d144.9630579153158!3d-37.81421797975186!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d43f1f2f2f3%3A0x5045675218ce840!2sMelbourne!5e0!3m2!1sen!2sau!4v1614312990000"></iframe>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container footer-grid">
+        <div>
+            <h3>Larry's</h3>
+            <p>Supplying Adelaide's film and photo community.</p>
+        </div>
+        <div>
+            <h4>Links</h4>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Equipment</a>
+        </div>
+        <div>
+            <h4>Contact</h4>
+            <a href="#">info@larrys.com.au</a>
+            <a href="#">0431 153 555</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        © 2026 Larry's. All Rights Reserved.
+    </div>
+</footer>
+
+</body>
+</html>

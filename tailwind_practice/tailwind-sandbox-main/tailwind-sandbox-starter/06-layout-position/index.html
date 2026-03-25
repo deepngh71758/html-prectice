@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>TailwindCSS</title>
+  </head>
+  <body>
+    <!-- Positioning -->
+     <div class="relative h-12 bg-orange-200 w-1/2">
+      <p>parentelement</p>
+      <div class="absolute bottom-0 right-0 bg-red-700 text-white p-2">
+        <p>child element</p>
+      </div>
+     </div>
+<br><hr><br> 
+    <!-- Top left corner -->
+     <div class="relative h-40 bg-red-200 w-1/2">
+      <p>parentelement</p>
+      <div class="absolute top-0 left-0 bg-red-700 text-white p-2">
+        <p>child element</p>
+      </div>
+     </div> 
+<br><hr><br> 
+
+    <!-- Top right corner -->
+     <div class="relative h-40 bg-red-200 w-1/2">
+      <p>parentelement</p>
+      <div class="absolute top-0 right-0 bg-red-700 text-white p-2">
+        <p>child element</p>
+      </div>
+     </div> 
+<br><hr><br> 
+
+    <!-- Bottom left corner -->
+     <div class="relative h-40 bg-red-200 w-1/2">
+      <p>parentelement</p>
+      <div class="absolute bottom-0 left-0 bg-red-700 text-white p-2">
+        <p>child element</p>
+      </div>
+     </div> 
+<br><hr><br> 
+
+    <!-- Bottom right corner -->
+     <div class="relative h-40 bg-red-200 w-1/2">
+      <p>parentelement</p>
+      <div class="absolute bottom-0 right-0 bg-red-700 text-white p-2">
+        <p>child element</p>
+      </div>
+     </div> 
+<br><hr><br> 
+    <!-- Span top edge -->
+     <div class="relative h-40 bg-red-200 w-1/2">
+      <p>parentelement</p>
+      <div class="absolute top-0 inset-x-0 bg-red-700 text-white p-2">
+        <p>child element</p>
+      </div>
+     </div>
+<br><hr><br> 
+    <!-- Span left edge -->
+     <div class="relative h-40 bg-red-200 w-1/2">
+      <p>parentelement</p>
+      <div class="absolute left-0 inset-y-0 bg-red-700 text-white p-2">
+        <p>child element</p>
+      </div>
+     </div>
+<br><hr><br> 
+    <!-- Span right edge -->
+     <div class="relative h-40 bg-red-200 w-1/2">
+      <p>parentelement</p>
+      <div class="absolute right-0 inset-y-0 bg-red-700 text-white p-2">
+        <p>child element</p>
+      </div>
+     </div>
+<br><hr><br> 
+    <!-- Span bottom edge -->
+     <div class="relative h-40 bg-red-200 w-1/2">
+      <p>parentelement</p>
+      <div class="absolute bottom-0 inset-x-0 bg-red-700 text-white p-2">
+        <p>child element</p>
+      </div>
+     </div>
+<br><hr><br> 
+    <!-- Display Classes -->
+     <div>
+      Lorem ipsum dolor sit, <span class="inline">amet consectetur adipisicing elit. Magnam</span> velit, odit blanditiis eos neque accusamus quasi dignissimos quis autem libero vero. Voluptates tempora <span class="inline-block text-red-500"> dicta deleniti suscipit iste, magnam numquam </span> architecto et reiciendis consequatur fuga sapiente debitis qui repellendus veritatis mollitia voluptatem laboriosam natus necessitatibus! Dicta maxime sed<span class="block"> aperiam tenetur ullam distinctio est beatae</span> quasi qui quam excepturi exercitationem at deleniti, quos amet quo ex? Sit blanditiis iure <span class="hidden"> laboriosam sed provident.</span> 
+     </div>
+<br><hr><br> 
+    <!-- Z-Index -->
+     <div class="relative h-40" >
+      <div class="absolute w-24 h-24 bg-yellow-500 top-8 right-10 z-50">item 1</div>
+      <div class="absolute w-24 h-24 bg-yellow-400 top-8 right-20 z-40">item 2</div>
+      <div class="absolute w-24 h-24 bg-yellow-300 top-8 right-32 z-30">item 3</div>
+      <div class="absolute w-24 h-24 bg-yellow-200 top-8 right-44 z-20">item 4</div>
+      <div class="absolute w-24 h-24 bg-yellow-100 top-8 right-56 z-10">item 5</div>
+     </div>
+<br><hr><br> 
+    <!-- Floats -->
+     <div class="w-1/2 h-56">
+      <img class="w-1/2 float-left mx-4" src="../assets/img/img1.jpg" alt="">
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Itaque dolorem, sapiente, eveniet ad blanditiis fugiat, quo mollitia exercitationem maiores laborum molestiae quae nostrum eos ipsum labore ut soluta? Autem, eos!</p>
+     </div>
+  </body>
+</html>
+
+<!-- Position Classes
+      static	    position: static;
+      fixed	      position: fixed;
+      absolute	  position: absolute;
+      relative	  position: relative;
+      sticky	    position: sticky;
+    -->
+
+<!-- Display Classes
+      block	            display: block;
+      inline-block	    display: inline-block;
+      inline	          display: inline;
+      flex	            display: flex;
+      inline-flex	      display: inline-flex;
+      table	            display: table;
+      grid	            display: grid;
+      inline-grid	      display: inline-grid;
+      contents	        display: contents;
+      list-item	        display: list-item;
+      hidden	          display: none;
+    -->
+
+<!-- Z-Index
+      z-0	    z-index: 0;
+      z-10	  z-index: 10;
+      z-20	  z-index: 20;
+      z-30	  z-index: 30;
+      z-40	  z-index: 40;
+      z-50	  z-index: 50;
+      z-auto	z-index: auto;
+    -->
+
+<!-- Float
+      float-right	  float: right;
+      float-left	  float: left;
+      float-none	  float: none;
+    -->
